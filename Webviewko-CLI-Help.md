@@ -1,3 +1,4 @@
+```
 Usage: webviewko options_list
 Arguments:
     url -> URI/URL to navigate (optional) { String }
@@ -9,3 +10,4 @@ Options:
     --init [] -> JS to run on page loading { String }
     --debug [false] -> Debug mode
     --help, -h -> Usage info
+```

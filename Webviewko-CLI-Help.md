@@ -1,5 +1,5 @@
 ```
-Usage: webviewko options_list
+Usage: webviewkocli options_list
 Arguments:
     url -> URI/URL to navigate (optional) { String }
 Options:
